@@ -1001,9 +1001,9 @@ corte e lista o efeito no CI.
 ## Fase 15 — Conformidade com as regras de escrita (Q9)
 
 **Fonte das regras:** a ordem de precedência está no `SKILL.md` (repo → Confluence →
-cópia local). Medido 11/12: o Confluence (v4) não tinha a regra 10, e
-`~/Documentos/Relatórios/regras-ia-testes/AGENTS.md` traz "login uma vez" e o direct
-grant (8.1), que o Confluence não tem.
+cópia local). Em 11/12 o Confluence ganhou a regra 10 (v5) e passou a bater com
+`~/Documentos/ai-rules-to-write-tests.md`. O `~/Documentos/Relatórios/regras-ia-testes/AGENTS.md`
+ainda traz "login uma vez" e o direct grant (8.1), que o Confluence não tem.
 
 Cada regra, com o detector e a confirmação:
 
